@@ -1,0 +1,61 @@
+# ---------------------------------------------
+# Grupo Work Security | site estático
+# ---------------------------------------------
+
+# Lixo do macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Lixo do Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores
+.idea/
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Imagens originais em alta resolução.
+# Só as versões otimizadas em site/assets/ vão para o repositório.
+originais/
+**/*.psd
+**/*.ai
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Ferramentas de deploy
+.netlify/
+.vercel/
+.firebase/
+.firebaserc
+firebase-debug.log
+
+# Caso o projeto ganhe build no futuro
+node_modules/
+dist/
+build/
+.cache/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.parcel-cache/
+
+# Servidor local de teste
+.python-http-server.log
+
+# Documentos de origem (folder, PDFs e DOCX da empresa).
+# Ficam só na máquina: são a fonte do conteúdo, mas pesam 23 MB
+# e não fazem parte do que é publicado.
+informacoes site\ /
+informacoes site/
